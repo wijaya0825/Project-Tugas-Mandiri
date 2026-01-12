@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="ad2eded2-c620-4a38-a0b1-e8a5f2509c3f">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[select * from sewa]]>
+	</queryString>
+	<field name="id_sewa" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="id_penyewa" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nopol" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="id_supir" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="tanggal_sewa" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="lama_sewa" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="total_bayar" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch">
+			<staticText>
+				<reportElement x="176" y="23" width="220" height="34" uuid="e0949476-6002-4c47-8d5a-cdefb4d82797"/>
+				<textElement>
+					<font size="24"/>
+				</textElement>
+				<text><![CDATA[Laporan Sewa Mobil]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="23" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="56" height="20" uuid="f2580d4a-8549-447a-8f00-97c1a41d7d18"/>
+				<textElement textAlignment="Justified"/>
+				<text><![CDATA[Id Sewa]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="56" y="0" width="59" height="20" uuid="787fceb9-93dc-467c-8d2b-7dfe41d0ac1e"/>
+				<textElement textAlignment="Justified"/>
+				<text><![CDATA[Id Penyewa]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="115" y="0" width="83" height="20" uuid="955bebf0-5c75-4913-9b5f-a8534b559153"/>
+				<textElement textAlignment="Justified"/>
+				<text><![CDATA[No Polisi]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="198" y="0" width="57" height="20" uuid="b388dd8c-dced-445d-9019-e6419d8a7dc7"/>
+				<textElement textAlignment="Justified"/>
+				<text><![CDATA[Id Supir]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="255" y="0" width="100" height="20" uuid="f5bbeb9d-4332-424e-9733-17f6748e3baa"/>
+				<textElement textAlignment="Justified"/>
+				<text><![CDATA[Tanggal Sewa]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="355" y="0" width="100" height="20" uuid="53d066af-2c16-4d1c-9b2f-3b26ab929d9e"/>
+				<textElement textAlignment="Justified"/>
+				<text><![CDATA[Lama Sewa]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="455" y="0" width="100" height="20" uuid="74037e3e-264a-41ec-8ef4-66fa1263f2bc"/>
+				<textElement textAlignment="Justified"/>
+				<text><![CDATA[Total Bayar]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="21" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="56" height="20" uuid="b880a837-7acc-4d8d-84e4-a1e972205942"/>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA[$F{id_sewa}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="56" y="0" width="59" height="20" uuid="1cbe6741-8f4f-438a-b4ce-bb299c8b7eaf"/>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA[$F{id_penyewa}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="115" y="0" width="83" height="20" uuid="0070c1e8-f23f-473a-96b2-ec6ef20fe8b1"/>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA[$F{nopol}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="198" y="0" width="57" height="20" uuid="c73e284c-4d2c-4881-89a3-dd1d284252c8"/>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA[$F{id_supir}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="255" y="0" width="100" height="20" uuid="006bbb37-2c72-4a12-bd0b-7e8db0c8e8c9"/>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA[$F{tanggal_sewa}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="355" y="0" width="100" height="20" uuid="ca3e93e8-3183-45c2-a2fd-7edf11c01035"/>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA[$F{lama_sewa}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="455" y="0" width="100" height="20" uuid="1072be43-747f-4a00-892d-09318e0ac4f9"/>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA[$F{total_bayar}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>

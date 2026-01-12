@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="34603747-5e8f-4cf4-82e0-dd9cc711ff67">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[select * from kendaraan]]>
+	</queryString>
+	<field name="nopol" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="jenis" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="merk" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="no_mesin" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="tarif" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="kapasitas" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch">
+			<staticText>
+				<reportElement x="170" y="26" width="232" height="32" uuid="9c82183e-cf48-4026-930a-28aafbd0d551"/>
+				<textElement textAlignment="Justified">
+					<font size="24"/>
+				</textElement>
+				<text><![CDATA[Laporan Kendaraan]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="21" splitType="Stretch">
+			<staticText>
+				<reportElement x="24" y="1" width="64" height="20" uuid="b676cb1c-cf52-4ac6-8946-7387385d7b3a"/>
+				<textElement textAlignment="Justified"/>
+				<text><![CDATA[No Polisi]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="88" y="1" width="82" height="20" uuid="cf032f22-2793-4d3a-89ee-b564f9d044c8"/>
+				<textElement textAlignment="Justified"/>
+				<text><![CDATA[Jenis]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="170" y="1" width="78" height="20" uuid="7a683da6-daa5-4467-9749-818e1ec975c2"/>
+				<textElement textAlignment="Justified"/>
+				<text><![CDATA[Merek Mobil]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="248" y="1" width="95" height="20" uuid="8a5e0a13-74d0-49a0-bfb7-d01112a40acc"/>
+				<textElement textAlignment="Justified"/>
+				<text><![CDATA[No Mesin]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="437" y="1" width="100" height="20" uuid="fcfc56eb-6e87-47c8-a295-0949e9bea3fd"/>
+				<textElement textAlignment="Justified"/>
+				<text><![CDATA[Kapasitas]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="346" y="1" width="90" height="20" uuid="65b0dccf-bd66-43cf-ad75-bd164152f6b7"/>
+				<textElement textAlignment="Justified"/>
+				<text><![CDATA[Tarif]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="25" splitType="Stretch">
+			<textField>
+				<reportElement x="24" y="0" width="64" height="20" uuid="59c3f3f3-7c41-4421-8c08-46db0b3c0f77"/>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA[$F{nopol}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="88" y="0" width="82" height="20" uuid="51705ba8-adda-4917-8da2-7225e2bb434b"/>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA[$F{jenis}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="170" y="0" width="75" height="20" uuid="426f4a50-4096-41f7-aff8-4a0b61f3738a"/>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA[$F{merk}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="248" y="0" width="95" height="20" uuid="06135ede-82b2-42c4-ba6f-afa0a57bceb2"/>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA[$F{no_mesin}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="345" y="0" width="91" height="20" uuid="ccba861e-72c4-4ff0-b5b4-7c576fab8bbc"/>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA[$F{tarif}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="437" y="0" width="100" height="20" uuid="23cfe730-6dee-47eb-bb86-b6cd2d5c7467"/>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA[$F{kapasitas}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>
